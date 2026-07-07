@@ -1,0 +1,33 @@
+.third {
+    color: salmon;
+}
+
+#prothom {
+    background-color: blueviolet;
+    color: chartreuse;
+    text-align: center;
+    border: 10px solid black;
+    margin: 30px 10px 20px 15px;
+    
+}
+
+#dritiyo {
+    background-color: aquamarine;
+    text-align: left;
+    border-left: 10px solid blue;
+    margin: 15px 10px 30px 15px;
+}
+
+#tritiyo {
+    background-color: chartreuse;
+    text-align: right;
+    border-right: 15px solid pink;
+    margin: 10px 20px 10px 20px;
+}
+#couthurto {
+    background-color: coral;
+    color: aqua;
+    text-align: center;
+    border-bottom: 20px solid greenyellow;
+    margin: 15px 30px 15px 30px;
+}
